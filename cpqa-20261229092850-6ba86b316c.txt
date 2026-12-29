@@ -1,1 +1,2 @@
 Synthetic harness fixture
+Second fixture line
